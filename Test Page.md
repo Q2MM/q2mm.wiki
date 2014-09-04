@@ -1,0 +1,1 @@
+I wonder how organization of these pages works by default.
