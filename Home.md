@@ -1,4 +1,4 @@
-## Q2MM
+# Q2MM
 ### Quantum Guided Molecular Mechanics
 
 Description here.
