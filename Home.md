@@ -4,6 +4,7 @@ Q2MM is a method for fitting parameters of molecular mechanics force fields. The
 
 ## Contents
 1. Introduction
+1. [Working with GitHub](Git)
 1. [Charges](Charges)
 1. [Gradient optimization methods](Gradient)
 
